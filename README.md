@@ -1,5 +1,8 @@
 # CIIT MotoShop Database
 
+by Elyjah Andres & John Jeboei Derit
+
+
 A CS105 Information Management project for a motorcycle shop with a warehouse garage. The MariaDB database tracks stock, customers, employees, and sales.
 
 | Table | What it stores |
