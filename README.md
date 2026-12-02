@@ -1,4 +1,4 @@
-# CIIT MotoShop Database
+# CIITMotors Database
 
 by Elyjah Andres & John Jeboei Derit of CS105 - 7
 
